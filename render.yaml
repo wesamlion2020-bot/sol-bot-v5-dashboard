@@ -1,0 +1,16 @@
+services:
+  - type: worker
+    name: sol-system-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: DASHBOARD_API_URL
+        sync: false
+      - key: BOT_API_KEY
+        sync: false
+      - key: BOT_CONFIG_FILE
+        value: /var/data/bot_config.json
+      - key: WARNINGS_FILE
+        value: /var/data/warnings.json
